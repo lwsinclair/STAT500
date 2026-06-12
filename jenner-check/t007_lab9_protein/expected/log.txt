@@ -1,0 +1,47 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA protein
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote protein (18 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=protein
+
+NOTE: ERROR: PROC GLM Type III SS requires R package 'car'. Install with: install.packages('car')
+NOTE: Warning messages:
+NOTE: 1: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: 2: In length(x) : closing unused connection 3 (stdin)
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC GLM data=protein
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/a781846b-3596-41f4-8bc0-7bad91ae5fd9/setr.avro
+NOTE: MEANS sidecar written to: /tmp/work/work/a781846b-3596-41f4-8bc0-7bad91ae5fd9/setr_means.json
+NOTE: ERROR: PROC GLM Type III SS requires R package 'car'. Install with: install.packages('car')
+NOTE: Warning messages:
+NOTE: 1: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: 2: In lapply(findLocals1(e, shadowed, cntxt, vars), function(x) if (typeof(x) ==  :
+NOTE:   closing unused connection 3 (stdin)
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: ODS plot written: glm_lsmeans_copper.spec.json
+NOTE: ODS plot written: glm_lsmeans_zinc.spec.json
+NOTE: ODS plot written: glm_lsmeans_copper*zinc.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC SGPLOT data=setr
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+

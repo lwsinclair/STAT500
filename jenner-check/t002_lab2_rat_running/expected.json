@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T07:14:26Z",
+  "_captured_run_id": "r_019ebaae28ac7eb1913f49e1e63b0840",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (8 lines)",
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: PROC TTEST data=set1",
+    "NOTE: PROC TTEST ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

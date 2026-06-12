@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_lab6_donuts",
+  "source_file": "Labs/Lab6/donuts.sas",
+  "source_blob_sha": "1b14b9308c985d9c199d6df1674b9a8c5d50f725",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Snedecor & Cochran doughnut frying oil experiment: 4 oil types, one-way ANOVA. PROC SGPLOT dot plot, PROC MEANS summary by oil type, PROC GLM ANOVA table. All data inline. Label with parentheses removed for parse compatibility; ODS RTF file output removed (not needed)."
+}

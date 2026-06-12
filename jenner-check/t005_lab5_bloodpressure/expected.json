@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T07:17:36Z",
+  "_captured_run_id": "r_019ebab11e04716288146fcc52ca2dcd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC TTEST data=set1",
+    "NOTE: PROC NPAR1WAY data=set1"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

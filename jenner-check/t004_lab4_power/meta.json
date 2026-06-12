@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_lab4_power",
+  "source_file": "Labs/Lab4/power.sas",
+  "source_blob_sha": "0538aeba694274bdcf21ed2dbaa7f42eaaea4817",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Sample size and power calculations for two-sample and one-sample t-tests. No data required. Trimmed to 5 representative PROC POWER calls from the original 10 to reduce runtime; core logic preserved."
+}

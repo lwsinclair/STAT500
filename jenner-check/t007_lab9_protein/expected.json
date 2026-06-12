@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T07:19:47Z",
+  "_captured_run_id": "r_019ebab3114877f2af530d6adf7c800f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 18 rows from DATALINES.",
+    "NOTE: PROC GLM data=protein"
+  ],
+  "log_does_not_contain": [
+    "[JENNER-ERROR",
+    "ERROR: Dataset"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

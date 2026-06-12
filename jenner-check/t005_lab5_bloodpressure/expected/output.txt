@@ -1,0 +1,58 @@
+                                        T-test for Difference in Blood Pressure                                         
+
+               The TTEST Procedure                
+               Variable:  systolic                
+
+trt                N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+Low               10  143.1000   11.7516    3.7162
+High              10  163.0000   10.0995    3.1937
+Diff (1-2)            -19.9000                    
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -4.06    0.0007
+Satterthwaite  Unequal        17.6     -4.06    0.0008
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.35    0.6590
+
+                                        T-test for Difference in Blood Pressure                                         
+
+                              The NPAR1WAY Procedure                              
+                Wilcoxon Scores (Rank Sums) for Variable systolic                 
+
+trt              N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+Low             10        66.0000           105.0000           13.2100      6.6000
+High            10       144.0000           105.0000           13.2100     14.4000
+
+      Kruskal-Wallis Test      
+
+Statistic                 Value
+---------------------  --------
+Chi-Square               8.7111
+DF                            1
+Pr > Chi-Square          0.0032
+P Value                  0.0032
+Exact Pr > Chi-Square    0.0019
+Exact P Value            0.0019
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  66.0000
+Expected Under H0                 105.0000
+Std Dev Under H0                   13.2138
+Z                                  -2.9136
+Two-Sided Pr > |Z|                  0.0036
+P Value                             0.0036
+Exact One-Sided Pr >= S             0.9990
+Exact One-Sided Pr <= S             0.0010
+Exact Two-Sided Pr >= |S - Mean|    0.0020
+
+

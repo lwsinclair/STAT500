@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_hw5_lightspeed",
+  "source_file": "Homework5/lightspeed_data.sas",
+  "source_blob_sha": "a5f4a94acd1da987153bd2e88a79b4877ae20f10",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Newcomb's speed of light dataset (1882), 100 observations across 5 trials. PROC MEANS by trial group + PROC GLM one-way ANOVA. All data inline (script obs=100 limits to first 100 of 100 rows). Datalines semicolon terminator added."
+}

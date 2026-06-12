@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_lab10_forbes",
+  "source_file": "Labs/Lab10/forbes.sas",
+  "source_blob_sha": "3f2f5400bd11822de0406290fed08a8db06792b8",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Forbes boiling-point atmospheric-pressure dataset; PROC REG simple linear regression with confidence/prediction intervals, Scheffe bounds, residual plots, and PROC UNIVARIATE normality check. All data inline in script. Only edit: unquoted LABEL values with parentheses replaced with quoted strings to fix a parse issue."
+}

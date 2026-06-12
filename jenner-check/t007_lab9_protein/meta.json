@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_lab9_protein",
+  "source_file": "Labs/Lab9/protein.sas",
+  "source_blob_sha": "2783fa663aeface862b24ea95c580ba71775a530",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Two-way factorial ANOVA: copper level (2) x zinc level (3) on protein yield. Original reads protein.txt via infile; substituted with inline DATALINES (18 rows, 3 replicates per 2x3 cell). Kept LSMEANS, ESTIMATE, CONTRAST, and residual plot logic from original. ODS RTF removed."
+}

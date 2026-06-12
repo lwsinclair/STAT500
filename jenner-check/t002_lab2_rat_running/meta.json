@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_lab2_rat_running",
+  "source_file": "Labs/Lab2/ratRunning.sas",
+  "source_blob_sha": "2531575c730c25209b16482612d2a505d4295933",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Rat running times experiment; PROC TTEST two-sample comparison of control vs drug group. All data inline. PROC MULTTEST permutation section omitted as unsupported; core TTEST + MEANS + SGPLOT kept. Fixed DATALINES indentation to remove spurious 'run;' row read issue."
+}

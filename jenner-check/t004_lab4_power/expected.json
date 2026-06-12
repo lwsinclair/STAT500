@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-12T07:16:32Z",
+  "_captured_run_id": "r_019ebab0409c77a296b842df5e0ed0e9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC POWER",
+    "NOTE: PROC POWER statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

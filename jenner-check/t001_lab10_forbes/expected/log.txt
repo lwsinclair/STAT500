@@ -1,0 +1,49 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA set1
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote set1 (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=set1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 18 rows from set1.
+NOTE: Wrote set1 (18 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Forbes Data.
+NOTE: PROC PRINT data=set1
+
+NOTE: PROC PRINT completed: 18 observations printed, 3 variables
+NOTE: PROC REG data=set1
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: Output dataset set2 written.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: DATA set2
+
+
+NOTE: Read 18 rows from set2.
+NOTE: Wrote set2 (17 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Residuals vs Estimated Means.
+NOTE: PROC SGPLOT data=set2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to  .
+NOTE: PROC UNIVARIATE
+

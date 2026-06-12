@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_lab5_bloodpressure",
+  "source_file": "Labs/Lab5/bloodpressure.sas",
+  "source_blob_sha": "6e156a43f9b50dce7e5d345a17510b7b42e34ca5",
+  "source_commit": "6068746253531b2ef5ffb8c455d1f8e17e46953a",
+  "tier": "real_data",
+  "notes": "Blood pressure comparison between Low and High sodium treatment groups. PROC TTEST two-sample comparison + PROC NPAR1WAY Wilcoxon rank-sum test with exact p-value. All data inline with DATALINES. Added explicit semicolon terminator for datalines block."
+}

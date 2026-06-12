@@ -1,0 +1,127 @@
+                          The GLM Procedure                           
+                     Dependent Variable: protein                      
+
+Source             DF  Sum of Squares  Mean Square   F Value    Pr > F
+-----------  --------  --------------  -----------  --------  --------
+copper              1       826.88889    826.88889     73.68    <.0001
+zinc                2        14.77778      7.38889      0.66    0.5354
+copper:zinc         2      1287.44444    643.72222     57.36    <.0001
+Error              12       134.66667     11.22222                    
+
+Root MSE           3.34996    R-Square            0.9405
+Adj R-Sq            0.9157
+
+                          The GLM Procedure                           
+                     Dependent Variable: protein                      
+
+Source             DF  Sum of Squares  Mean Square   F Value    Pr > F
+-----------  --------  --------------  -----------  --------  --------
+copper              1       826.88889    826.88889     73.68    <.0001
+zinc                2        14.77778      7.38889      0.66    0.5354
+copper:zinc         2      1287.44444    643.72222     57.36    <.0001
+Error              12       134.66667     11.22222                    
+
+Root MSE           3.34996    R-Square            0.9405
+Adj R-Sq            0.9157
+
+                    Parameter Estimates                     
+
+Parameter       Estimate  Standard Error   t Value  Pr > |t|
+-------------  ---------  --------------  --------  --------
+(Intercept)     71.66667         1.93410     37.05    <.0001
+copper2        -17.00000         2.73523     -6.22    <.0001
+zinc2          -10.66667         2.73523     -3.90    0.0021
+zinc3            8.33333         2.73523      3.05    0.0101
+copper2:zinc2   25.66667         3.86820      6.64    <.0001
+copper2:zinc3  -15.33333         3.86820     -3.96    0.0019
+
+                   Contrast Results                    
+
+Contrast            DF  Contrast SS   F Value    Pr > F
+------------  --------  -----------  --------  --------
+copper diff.         1     546.1333     48.67    <.0001
+
+                     Estimate Results                      
+
+Label          Estimate  Standard Error   t Value  Pr > |t|
+------------  ---------  --------------  --------  --------
+copper diff.  -42.66667         6.11616     -6.98    <.0001
+Zinc L1-L2    -19.00000         2.73523     -6.95    <.0001
+Zinc L1/2-L3  -26.83333         5.63882     -4.76    0.0005
+
+       Means for Effect: copper       
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1         70.88889   8.69546         9
+2         57.33333  10.19804         9
+
+        Means for Effect: zinc        
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1         63.16667   9.82683         6
+2         65.33333   5.57375         6
+3         63.83333  17.94900         6
+
+  Least Squares Means for copper  
+
+Level       LSMean  Standard Error
+--------  --------  --------------
+1          70.8889          1.1167
+2          57.3333          1.1167
+
+     Differences of Least Squares Means for copper      
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|
+----------  --------  --------------  --------  --------
+1 - 2        13.5556          1.5792      8.58    <.0001
+
+   Least Squares Means for zinc   
+
+Level       LSMean  Standard Error
+--------  --------  --------------
+1          63.1667          1.3676
+2          65.3333          1.3676
+3          63.8333          1.3676
+
+      Differences of Least Squares Means for zinc       
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|
+----------  --------  --------------  --------  --------
+1 - 2        -2.1667          1.9341     -1.12    0.2845
+1 - 3        -0.6667          1.9341     -0.34    0.7363
+2 - 3         1.5000          1.9341      0.78    0.4530
+
+Least Squares Means for copper*zinc
+
+Level       LSMean  Standard Error
+--------  --------  --------------
+1*1        71.6667          1.9341
+2*1        54.6667          1.9341
+1*2        61.0000          1.9341
+2*2        69.6667          1.9341
+1*3        80.0000          1.9341
+2*3        47.6667          1.9341
+
+   Differences of Least Squares Means for copper*zinc   
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|
+----------  --------  --------------  --------  --------
+1*1 - 2*1    17.0000          2.7352      6.22    <.0001
+1*1 - 1*2    10.6667          2.7352      3.90    0.0021
+1*1 - 2*2     2.0000          2.7352      0.73    0.4787
+1*1 - 1*3    -8.3333          2.7352     -3.05    0.0101
+1*1 - 2*3    24.0000          2.7352      8.77    <.0001
+2*1 - 1*2    -6.3333          2.7352     -2.32    0.0391
+2*1 - 2*2   -15.0000          2.7352     -5.48    0.0001
+2*1 - 1*3   -25.3333          2.7352     -9.26    <.0001
+2*1 - 2*3     7.0000          2.7352      2.56    0.0250
+1*2 - 2*2    -8.6667          2.7352     -3.17    0.0081
+1*2 - 1*3   -19.0000          2.7352     -6.95    <.0001
+1*2 - 2*3    13.3333          2.7352      4.87    0.0004
+2*2 - 1*3   -10.3333          2.7352     -3.78    0.0026
+2*2 - 2*3    22.0000          2.7352      8.04    <.0001
+1*3 - 2*3    32.3333          2.7352     11.82    <.0001
+
+

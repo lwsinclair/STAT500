@@ -1,0 +1,235 @@
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+
+  Computed Results
+  ---------------------------------------------------------
+  N Per Group           26
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+
+  Computed Results
+  ---------------------------------------------------------
+  N Per Group           26
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+
+  Computed Results
+  ---------------------------------------------------------
+  N Per Group           30
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+
+  Computed Results
+  ---------------------------------------------------------
+  N Per Group           34
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+
+  Computed Results
+  ---------------------------------------------------------
+  N Per Group           42
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+  N Per Group           10
+
+  Computed Results
+  ---------------------------------------------------------
+  Power                 0.395
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+  N Per Group           20
+
+  Computed Results
+  ---------------------------------------------------------
+  Power                 0.693
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+  N Per Group           30
+
+  Computed Results
+  ---------------------------------------------------------
+  Power                 0.861
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+  N Per Group           40
+
+  Computed Results
+  ---------------------------------------------------------
+  Power                 0.942
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       4
+  Standard Deviation    5
+  N Per Group           50
+
+  Computed Results
+  ---------------------------------------------------------
+  Power                 0.977
+  Effect Size           0.8000
+
+
+
+                         The POWER Procedure
+
+  Analysis: ONESAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Alpha                 0.05
+  Sides                 2
+  Mean                  6
+  Null Mean             0
+  Standard Deviation    9
+
+  Computed Results
+  ---------------------------------------------------------
+  N Total               20
+  Effect Size           0.6670
+
+
+
+                         The POWER Procedure
+
+  Analysis: TWOSAMPLEMEANS
+
+  Fixed Scenario Elements
+  ---------------------------------------------------------
+  Test                  DIFF
+  Alpha                 0.05
+  Sides                 2
+  Mean Difference       12
+  Standard Deviation    9.18
+  N Per Group           18
+
+  Computed Results
+  ---------------------------------------------------------
+  Power                 0.968
+  Effect Size           1.3070
+
+
+
